@@ -1,6 +1,6 @@
 # Kivmo Chinese TTS 100M · V2
 
-**[▶ 连续试听 10 段 · 1 分 16 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/all.mp3)**　·　[下载权重](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M-v2/tree/main)　·　[推理代码](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2)　·　[查看 V1](https://github.com/ClarkWain/kivmo-chinese-tts-100M)
+**[▶ 连续试听 10 段 · 1 分 16 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/all.mp3)**　·　[下载权重](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M-v2/tree/main)　·　[推理代码](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2)　·　[查看 V1](https://github.com/ClarkWain/kivmo-chinese-tts-100M)
 
 中文语音合成模型，单一普通话女声，支持 CPU 和 CUDA。输入文字即可生成 24 kHz 单声道 WAV。下载权重与依赖后可以离线运行，无需参考录音或教师模型。
 
@@ -8,22 +8,22 @@ V2 基于 R24S 发布。原版权重 **96.52 MB**，INT8 量化版 **49.57 MB**�
 
 ## 试听
 
-[▶ 姐姐和爸爸](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/family.wav)　·　[▶ 透明的小青蛙](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/frog.wav)　·　[▶ 旧书店里的车票](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/bookshop.wav)
+[▶ 姐姐和爸爸](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/family.wav)　·　[▶ 透明的小青蛙](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/frog.wav)　·　[▶ 旧书店里的车票](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/bookshop.wav)
 
 点击 ▶ 直接听原版或 INT8 版。两列用相同的文字、语速、风格与种子。样音均由 V2 学生模型生成，部分原版样音做过整段音量匹配。合辑按表格顺序播放原版，相邻两段间隔 0.75 秒。
 
 | 场景 | 原版 | INT8 | 输入文字 |
 | --- | --- | --- | --- |
-| 日常对话 | [▶ 3.11 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/family.wav) | [▶ 3.13 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/family.wav) | 姐姐，你把爸爸的老花镜收哪儿去了？ |
-| 雨点落下来 | [▶ 4.81 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/rain.wav) | [▶ 4.83 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/rain.wav) | 雨点从遮阳棚上一滴滴落下来，刚好落在我的鞋尖上。 |
-| 惊喜发现 | [▶ 7.34 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/frog.wav) | [▶ 7.37 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/frog.wav) | 哇，刚开始我还以为是水滴，凑近了才看清，叶子上趴着一只透明的小青蛙！ |
-| 温柔安慰 | [▶ 6.74 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/comfort.wav) | [▶ 6.78 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/comfort.wav) | 刚才还担心得睡不着，这会儿总算有消息了。好啦，咱们回家吧。 |
-| 儿童故事 | [▶ 9.42 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/story.wav) | [▶ 9.41 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/story.wav) | 小弟弟拍拍肚皮说，哥哥，我还能再吃半块吗？小狼笑了，把最后一块饼掰成了两半。 |
-| 中英混读 | [▶ 4.66 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/mixed.wav) | [▶ 4.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/mixed.wav) | 你先把那份PDF发给小许，WiFi密码我待会儿写给他。 |
-| 天气预报 | [▶ 5.48 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/weather.wav) | [▶ 5.49 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/weather.wav) | 受冷空气影响，明天清晨的最低气温将降至零下三摄氏度。 |
-| 车站广播 | [▶ 4.99 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/train.wav) | [▶ 4.99 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/train.wav) | 乘坐G728次列车的旅客请注意，检票口已调整至B6。 |
-| 冰面 | [▶ 2.58 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/ice.wav) | [▶ 2.59 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/ice.wav) | 哇，冰面竟然在嗡嗡响！ |
-| 旧书店里的车票 | [▶ 20.23 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/bookshop.wav) | [▶ 20.31 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@main/samples/int8/bookshop.wav) | 那家旧书店快关门的时候，我在一本地图里发现了一张车票。背面有一行小字，写着，到了海边，记得给我打个电话。我认出了那笔迹。那是二十年前，妈妈送我出门时写的。 |
+| 日常对话 | [▶ 3.11 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/family.wav) | [▶ 3.13 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/family.wav) | 姐姐，你把爸爸的老花镜收哪儿去了？ |
+| 雨点落下来 | [▶ 4.81 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/rain.wav) | [▶ 4.83 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/rain.wav) | 雨点从遮阳棚上一滴滴落下来，刚好落在我的鞋尖上。 |
+| 惊喜发现 | [▶ 7.34 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/frog.wav) | [▶ 7.37 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/frog.wav) | 哇，刚开始我还以为是水滴，凑近了才看清，叶子上趴着一只透明的小青蛙！ |
+| 温柔安慰 | [▶ 6.74 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/comfort.wav) | [▶ 6.78 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/comfort.wav) | 刚才还担心得睡不着，这会儿总算有消息了。好啦，咱们回家吧。 |
+| 儿童故事 | [▶ 9.42 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/story.wav) | [▶ 9.41 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/story.wav) | 小弟弟拍拍肚皮说，哥哥，我还能再吃半块吗？小狼笑了，把最后一块饼掰成了两半。 |
+| 中英混读 | [▶ 4.66 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/mixed.wav) | [▶ 4.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/mixed.wav) | 你先把那份PDF发给小许，WiFi密码我待会儿写给他。 |
+| 天气预报 | [▶ 5.48 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/weather.wav) | [▶ 5.49 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/weather.wav) | 受冷空气影响，明天清晨的最低气温将降至零下三摄氏度。 |
+| 车站广播 | [▶ 4.99 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/train.wav) | [▶ 4.99 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/train.wav) | 乘坐G728次列车的旅客请注意，检票口已调整至B6。 |
+| 冰面 | [▶ 2.58 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/ice.wav) | [▶ 2.59 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/ice.wav) | 哇，冰面竟然在嗡嗡响！ |
+| 旧书店里的车票 | [▶ 20.23 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/bookshop.wav) | [▶ 20.31 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M-v2@audio/samples/int8/bookshop.wav) | 那家旧书店快关门的时候，我在一本地图里发现了一张车票。背面有一行小字，写着，到了海边，记得给我打个电话。我认出了那笔迹。那是二十年前，妈妈送我出门时写的。 |
 
 [样音与原始 WAV](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2/tree/main/samples) · [逐条输入与种子](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2/blob/main/samples/inputs.json)
 
