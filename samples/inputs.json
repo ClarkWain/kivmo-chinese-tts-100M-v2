@@ -1,0 +1,82 @@
+[
+  {
+    "text": "姐姐，你把爸爸的老花镜收哪儿去了？",
+    "style": "auto",
+    "seed": 296981,
+    "speed": "normal",
+    "original": "family.wav",
+    "int8": "int8/family.wav"
+  },
+  {
+    "text": "雨点从遮阳棚上一滴滴落下来，刚好落在我的鞋尖上。",
+    "style": "auto",
+    "seed": 297932,
+    "speed": "normal",
+    "original": "rain.wav",
+    "int8": "int8/rain.wav"
+  },
+  {
+    "text": "哇，刚开始我还以为是水滴，凑近了才看清，叶子上趴着一只透明的小青蛙！",
+    "style": "auto",
+    "seed": 294445,
+    "speed": "normal",
+    "original": "frog.wav",
+    "int8": "int8/frog.wav"
+  },
+  {
+    "text": "刚才还担心得睡不着，这会儿总算有消息了。好啦，咱们回家吧。",
+    "style": "auto",
+    "seed": 299200,
+    "speed": "normal",
+    "original": "comfort.wav",
+    "int8": "int8/comfort.wav"
+  },
+  {
+    "text": "小弟弟拍拍肚皮说，哥哥，我还能再吃半块吗？小狼笑了，把最后一块饼掰成了两半。",
+    "style": "auto",
+    "seed": 301736,
+    "speed": "normal",
+    "original": "story.wav",
+    "int8": "int8/story.wav"
+  },
+  {
+    "text": "你先把那份PDF发给小许，WiFi密码我待会儿写给他。",
+    "style": "auto",
+    "seed": 297615,
+    "speed": "normal",
+    "original": "mixed.wav",
+    "int8": "int8/mixed.wav"
+  },
+  {
+    "text": "受冷空气影响，明天清晨的最低气温将降至零下三摄氏度。",
+    "style": "auto",
+    "seed": 305223,
+    "speed": "normal",
+    "original": "weather.wav",
+    "int8": "int8/weather.wav"
+  },
+  {
+    "text": "乘坐G728次列车的旅客请注意，检票口已调整至B6。",
+    "style": "auto",
+    "seed": 307125,
+    "speed": "normal",
+    "original": "train.wav",
+    "int8": "int8/train.wav"
+  },
+  {
+    "text": "哇，冰面竟然在嗡嗡响！",
+    "style": "surprise",
+    "seed": 36756,
+    "speed": "normal",
+    "original": "ice.wav",
+    "int8": "int8/ice.wav"
+  },
+  {
+    "text": "那家旧书店快关门的时候，我在一本地图里发现了一张车票。背面有一行小字，写着，到了海边，记得给我打个电话。我认出了那笔迹。那是二十年前，妈妈送我出门时写的。",
+    "style": "auto",
+    "seed": 85153,
+    "speed": "normal",
+    "original": "bookshop.wav",
+    "int8": "int8/bookshop.wav"
+  }
+]
